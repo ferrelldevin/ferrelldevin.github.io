@@ -7,7 +7,7 @@
 
 The forwards are instant `meta refresh` redirects with a canonical link, because GitHub Pages cannot send server-side 301s. Google reads an instant meta refresh as a permanent redirect ([Google Search Central](https://developers.google.com/search/docs/crawling-indexing/301-redirects)). Keep them for at least a year.
 
-Project sites under this account keep their own addresses and are not affected: veteran-resources (printed QR codes point at it), studykit, vetkit, cmai-tracker. Do **not** add a custom domain to this repo: a user site's custom domain is inherited by every project site ([GitHub Docs](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/about-custom-domains-and-github-pages)), which would move the kit off the addresses its QR codes use.
+Project sites under this account keep their own addresses and are not affected: veteran-resources (printed QR codes point at it), studykit, vetkit, cmai-caregiver-app. Do **not** add a custom domain to this repo: a user site's custom domain is inherited by every project site ([GitHub Docs](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/about-custom-domains-and-github-pages)), which would move the kit off the addresses its QR codes use.
 
 To restore the old pages, `git revert` the redirect commit. The old Projects page is at 6b5a5c6.
 
